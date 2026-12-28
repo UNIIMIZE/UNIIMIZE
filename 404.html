@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | uniimize</title>
+  <meta name="description" content="The page you’re looking for has drifted out of orbit. Head back to uniimize — Brand Growth & Communications Agency." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#790b13" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/poppins-normal-400.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/poppins-normal-600.woff2" crossorigin />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .err-page {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      background: var(--secondary);
+    }
+
+    .err-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 36px;
+      position: relative;
+      z-index: 5;
+      max-width: var(--max-w);
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .err-orbit-bg {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      transform: translate(-50%, -50%);
+      width: min(92vw, 760px);
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      box-shadow: inset 0 0 0 1px rgba(121, 11, 19, 0.11);
+      pointer-events: none;
+    }
+
+    .err-orbit-bg::before {
+      content: "";
+      position: absolute;
+      inset: 14%;
+      border-radius: 50%;
+      box-shadow: inset 0 0 0 1px rgba(121, 11, 19, 0.08);
+    }
+
+    .err-orbit-bg::after {
+      content: "";
+      position: absolute;
+      top: -6px;
+      left: 50%;
+      width: 12px;
+      height: 12px;
+      margin-left: -6px;
+      border-radius: 50%;
+      background: var(--primary);
+      box-shadow: 0 0 0 4px var(--support);
+      transform-origin: 6px min(46vw, 386px);
+      animation: err-orbit 18s linear infinite;
+    }
+
+    @keyframes err-orbit {
+      to { transform: rotate(360deg); }
+    }
+
+    .err-main {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      padding: 36px 22px 64px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .err-code {
+      font-size: clamp(92px, 20vw, 184px);
+      font-weight: 600;
+      line-height: 0.92;
+      letter-spacing: -0.06em;
+      color: var(--primary);
+      margin-bottom: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.06em;
+    }
+
+    .err-code .err-zero {
+      display: inline-grid;
+      place-items: center;
+      width: 0.8em;
+      height: 0.8em;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--secondary);
+      position: relative;
+      box-shadow: 0 22px 44px -20px rgba(121, 11, 19, 0.5);
+    }
+
+    .err-code .err-zero svg {
+      width: 0.36em;
+      height: 0.36em;
+      animation: oh-twinkle 4s ease-in-out infinite;
+    }
+
+    .err-title {
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+
+    .err-title em {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .err-sub {
+      font-size: 15.5px;
+      line-height: 1.6;
+      color: var(--ink-muted);
+      max-width: 440px;
+      margin: 0 auto 32px;
+    }
+
+    .err-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .err-foot {
+      position: relative;
+      z-index: 3;
+      text-align: center;
+      padding: 20px 22px 28px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 640px) {
+      .err-nav { padding: 16px 18px; }
+      .err-actions { flex-direction: column; }
+      .err-actions .pill-btn { width: 100%; max-width: 280px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .err-orbit-bg::after,
+      .err-code .err-zero svg { animation: none; }
+    }
+  </style>
+</head>
+
+<body class="err-page">
+
+  <div class="err-orbit-bg" aria-hidden="true"></div>
+
+  <header class="err-nav">
+    <a href="index.html#home" aria-label="uniimize home">
+      <img src="assets/logo.png" alt="uniimize" class="brand-logo logo-mobile" />
+    </a>
+    <a href="index.html#services" class="pill-btn pill-btn-light" style="height:40px;padding:0 18px;font-size:13px">
+      Explore Services
+    </a>
+  </header>
+
+  <main class="err-main">
+    <span class="eyebrow">Error 404</span>
+    <div class="err-code" aria-label="404">
+      <span>4</span>
+      <span class="err-zero" aria-hidden="true">
+        <svg viewBox="-15 -15 30 30">
+          <path d="M0-15C1-4 3-1.6 13 0C3 1.6 1 4 0 15C-1 4-3 1.6-13 0C-3-1.6-1-4 0-15Z" fill="#fff0dc" />
+        </svg>
+      </span>
+      <span>4</span>
+    </div>
+    <h1 class="err-title">This page drifted <em>out of orbit.</em></h1>
+    <p class="err-sub">The link you followed may have moved or no longer exists. Let’s bring you back to stronger brands and clearer signals.</p>
+    <div class="err-actions">
+      <a href="index.html#home" class="pill-btn pill-btn-dark">
+        Back to home
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1.5 6h9M7 2.5L10.5 6 7 9.5" />
+        </svg>
+      </a>
+      <a href="index.html#services" class="pill-btn pill-btn-light">View Plans (INR)</a>
+    </div>
+  </main>
+
+  <footer class="err-foot">
+    uniimize &mdash; Your Brand’s Growth Partner.
+  </footer>
+
+</body>
+
+</html>
